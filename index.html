@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense & Budget Visualizer</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>💰 Smart Expense Tracker</h1>
+<p class="subtitle">
+    Track your spending, analyze your habits, and stay on budget.
+</p>
+
+        <button id="themeToggle">
+            🌙 Dark Mode
+        </button>
+    </header>
+
+    <section class="balance-card">
+        <p>Total Balance</p>
+        <h2 id="balance">$0.00</h2>
+    </section>
+
+    <section class="summary-card">
+
+        <h3>Monthly Summary</h3>
+
+        <div class="summary-content">
+
+            <div>
+                <p>Total Transactions</p>
+                <h4 id="totalTransactions">0</h4>
+            </div>
+
+            <div>
+                <p>This Month Spending</p>
+                <h4 id="monthlySpending">$0.00</h4>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="form-card">
+
+        <h3>Add Transaction</h3>
+
+        <form id="expenseForm">
+
+            <input
+                type="text"
+                id="itemName"
+                placeholder="Item Name"
+            >
+
+            <input
+                type="number"
+                id="amount"
+                placeholder="Amount"
+            >
+
+            <select id="category">
+
+                <option value="">
+                    Select Category
+                </option>
+
+                <option value="Food">
+                    Food
+                </option>
+
+                <option value="Transport">
+                    Transport
+                </option>
+
+                <option value="Entertainment">
+                    Entertainment
+                </option>
+
+                <option value="Shopping">
+                    Shopping
+                </option>
+
+                <option value="Bills">
+                    Bills
+                </option>
+
+            </select>
+
+            <button type="submit">
+                Add Transaction
+            </button>
+
+        </form>
+
+    </section>
+
+    <section class="sort-section">
+
+        <select id="sortBy">
+            <option value="latest">Latest</option>
+            <option value="amount">Amount</option>
+            <option value="category">Category</option>
+        </select>
+
+    </section>
+
+    <div class="content">
+
+        <section class="transactions">
+
+            <h3>Transaction History</h3>
+
+            <div id="transactionList"></div>
+
+        </section>
+
+        <section class="chart-card">
+
+            <h3>Spending Distribution</h3>
+
+            <canvas id="expenseChart"></canvas>
+
+        </section>
+
+    </div>
+
+</div>
+
+<footer class="footer">
+    <p>
+        © 2026 Moh Reza Alfi Ali
+        <span>|</span>
+        Expense & Budget Visualizer
+        <span>|</span>
+        CodingCamp Project
+    </p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
